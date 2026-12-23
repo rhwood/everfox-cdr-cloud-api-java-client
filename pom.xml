@@ -49,7 +49,7 @@ limitations under the License.
             <groupId>tools.jackson.core</groupId>
             <artifactId>jackson-databind</artifactId>
             <!-- Use only LTS versions -->
-            <version>3.1.10</version>
+            <version>3.3.1</version>
         </dependency>
 
         <!-- Testing -->
@@ -62,7 +62,7 @@ limitations under the License.
         <dependency>
             <groupId>org.mockito</groupId>
             <artifactId>mockito-core</artifactId>
-            <version>5.24.0</version>
+            <version>5.25.0</version>
             <scope>test</scope>
         </dependency>
     </dependencies>
@@ -73,7 +73,7 @@ limitations under the License.
                 <plugin>
                     <groupId>com.diffplug.spotless</groupId>
                     <artifactId>spotless-maven-plugin</artifactId>
-                    <version>3.10.4</version>
+                    <version>3.12.0</version>
                     <configuration>
                         <java>
                             <palantirJavaFormat>
@@ -156,7 +156,7 @@ limitations under the License.
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-surefire-plugin</artifactId>
-                <version>3.6.1</version>
+                <version>3.7.0</version>
                 <configuration>
                     <!-- Load Mockito as a Java agent instead of relying on self-attach (JEP 451);
                          disable CDS to silence the warning caused by the agent appending to the bootclasspath -->
@@ -237,7 +237,7 @@ limitations under the License.
             <plugin>
                 <groupId>org.jacoco</groupId>
                 <artifactId>jacoco-maven-plugin</artifactId>
-                <version>0.8.15</version>
+                <version>0.8.16</version>
                 <executions>
                     <execution>
                         <id>prepare-agent</id>
@@ -321,7 +321,7 @@ limitations under the License.
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-surefire-report-plugin</artifactId>
-                <version>3.6.1</version>
+                <version>3.7.0</version>
             </plugin>
             <plugin>
                 <groupId>org.jacoco</groupId>
