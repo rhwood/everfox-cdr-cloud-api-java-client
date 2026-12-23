@@ -49,7 +49,7 @@ limitations under the License.
             <groupId>tools.jackson.core</groupId>
             <artifactId>jackson-databind</artifactId>
             <!-- Use only LTS versions -->
-            <version>3.1.8</version>
+            <version>3.1.10</version>
         </dependency>
 
         <!-- Testing -->
