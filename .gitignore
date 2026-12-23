@@ -16,6 +16,9 @@ buildNumber.properties
 # JDT-specific (Eclipse Java Development Tools)
 .classpath
 
+# JFrog configuration
+.jfrog
+
 # VSCode
 .vscode
 
